@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>saudi</title>
+<meta name="description" content="saudi makes minecraft clients, forensics tools, discord bots and websites.">
+<meta name="theme-color" content="#071b1f">
+<meta property="og:title" content="saudi">
+<meta property="og:description" content="minecraft clients, forensics tools, discord bots and websites.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://balmainnn.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop stop-color='%23fff2d8'/%3E%3Cstop offset='.4' stop-color='%23ffac30'/%3E%3Cstop offset='.7' stop-color='%23e03a18'/%3E%3Cstop offset='1' stop-color='%23084a50'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#clients">skip to content</a>
+
+<nav class="nav" aria-label="sections">
+  <a class="nav-name" href="#home">saudi</a>
+  <div class="nav-links">
+    <a href="#clients">clients</a>
+    <a href="#forensics">forensics</a>
+    <a href="#luma">luma</a>
+    <a href="#commissions">commissions</a>
+  </div>
+  <a class="nav-cta" href="#contact">contact</a>
+</nav>
+
+<main>
+  <header class="hero" id="home" data-trace="the intro">
+    <canvas id="heat" aria-hidden="true"></canvas>
+    <h1 id="name">saudi</h1>
+    <div class="hero-foot wrap">
+      <p>i make minecraft clients, and the tools that find what they leave behind.</p>
+      <div class="row">
+        <a class="btn" href="https://t.me/doubletextswhenileave" target="_blank" rel="noopener">message me on telegram</a>
+        <a class="btn quiet" href="#clients">see the clients</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap clients" id="clients" data-trace="clients">
+    <div class="head">
+      <h2>i own two minecraft clients</h2>
+      <p>both run on 1.21. spectrum is made with hazardvi, echo is just me.</p>
+    </div>
+    <div class="stage" id="stage">
+      <img id="shot" src="work/spectrum-modules.webp" width="1400" height="787" alt="Spectrum's combat module menu open in game">
+      <img id="shot-heat" class="lens" src="work/spectrum-modules-heat.webp" width="1400" height="787" alt="">
+    </div>
+    <div class="stage-bar">
+      <div class="seg" role="group" aria-label="choose a screenshot">
+        <button aria-pressed="true" data-shot="spectrum-modules" data-alt="Spectrum's combat module menu open in game">spectrum menu</button>
+        <button aria-pressed="false" data-shot="spectrum-hud" data-alt="Spectrum's HUD editor with draggable elements">spectrum hud editor</button>
+        <button aria-pressed="false" data-shot="echo-menu" data-alt="Echo's combat menu with aim assist settings">echo menu</button>
+      </div>
+      <a class="link" href="https://discord.gg/wkbxguPbCp" target="_blank" rel="noopener">join the spectrum discord</a>
+    </div>
+  </section>
+
+  <section class="wrap forensics" id="forensics" data-trace="forensics">
+    <div class="head">
+      <h2>i also build the other side</h2>
+      <p>i develop phantom, an anticheat, with hazardvi and stealthreflex. on my own i write free, read-only tools that show what windows remembers.</p>
+    </div>
+    <ul class="traces glass">
+      <li><a href="https://github.com/balmainnn/bam-parser" target="_blank" rel="noopener"><b>you ran a program</b><span>windows logs it in the registry, under bam</span><em>bam-parser</em></a></li>
+      <li><a href="https://github.com/balmainnn/rewind" target="_blank" rel="noopener"><b>you plugged in a usb</b><span>the device stays listed in the registry</span><em>rewind</em></a></li>
+      <li><a href="https://github.com/balmainnn/rewind" target="_blank" rel="noopener"><b>you opened a file</b><span>recent items and jump lists keep a record</span><em>rewind</em></a></li>
+      <li><a href="https://github.com/balmainnn/jvm-hook-detect" target="_blank" rel="noopener"><b>you loaded a dll into java</b><span>it can show up in the game's loaded modules</span><em>jvm-hook-detect</em></a></li>
+      <li><a href="https://github.com/balmainnn/memory-scope" target="_blank" rel="noopener"><b>something crashed</b><span>the dump file holds modules and memory ranges</span><em>memory-scope</em></a></li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="luma" data-trace="luma">
+    <div class="luma">
+      <div class="luma-copy">
+        <h2>luma turns your desktop into a music player</h2>
+        <p>it follows spotify, apple music or youtube music and adds a glass player, synced lyrics and live wallpapers. free, with no account and no tracking.</p>
+        <div class="row">
+          <a class="btn dark" href="https://github.com/balmainnn/Luma/releases/download/v0.1.0/Luma_0.1.0_x64-setup.exe">download for windows</a>
+          <a class="btn dark" href="https://github.com/balmainnn/Luma/releases/download/v0.1.0/Luma_0.1.0_universal.dmg">download for mac</a>
+        </div>
+        <a class="link" href="https://balmainnn.github.io/Luma/" target="_blank" rel="noopener">more about luma</a>
+      </div>
+      <img src="work/luma.png" width="256" height="256" alt="Luma app icon" loading="lazy">
+    </div>
+    <ul class="small-work">
+      <li><a href="https://github.com/balmainnn/hitboxeditor" target="_blank" rel="noopener"><b>hitbox editor</b><span>change how every hitbox looks in minecraft</span></a></li>
+      <li><a href="https://github.com/balmainnn/combo-counter" target="_blank" rel="noopener"><b>combo counter</b><span>a pvp hud that tracks hits for you and your opponent</span></a></li>
+      <li><a href="https://github.com/balmainnn/discord-rpc-customiser" target="_blank" rel="noopener"><b>discord rpc customiser</b><span>set your own discord rich presence</span></a></li>
+    </ul>
+  </section>
+
+  <section class="wrap commissions" id="commissions" data-trace="commissions">
+    <div class="head">
+      <h2>i can make one for you</h2>
+      <p>we agree on features and price before i start, and you get previews while i build. payment and delivery happen in dms.</p>
+    </div>
+    <form class="order glass" id="order">
+      <fieldset>
+        <legend>what do you need?</legend>
+        <label><input type="radio" name="kind" value="a minecraft client" checked><span><b>minecraft client</b>.exe or mod, built around the features you want</span></label>
+        <label><input type="radio" name="kind" value="a roblox script"><span><b>roblox script</b>made to run smooth and stable</span></label>
+        <label><input type="radio" name="kind" value="a discord bot"><span><b>discord bot</b>moderation, tickets, logging or anything custom</span></label>
+        <label><input type="radio" name="kind" value="a website"><span><b>website</b>landing pages, bio links and interactive 3d</span></label>
+      </fieldset>
+      <div class="order-msg">
+        <label for="details">tell me about it</label>
+        <textarea id="details" rows="5" maxlength="600" placeholder="the features you want, and when you need it"></textarea>
+        <button class="btn" type="submit">open it in telegram</button>
+        <p class="hint">your message is filled in for you. nothing sends until you press send.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="wrap evidence" id="evidence">
+    <div class="head">
+      <h2>this is what you left here</h2>
+      <p id="report">everything leaves a trace, including this visit. it stays in your browser and is gone when you refresh.</p>
+    </div>
+    <div class="maps glass" id="maps"></div>
+    <div class="row"><button class="btn quiet" id="wipe" type="button">wipe the evidence</button><p id="wiped" role="status"></p></div>
+  </section>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>come say hi</h2>
+      <div class="row">
+        <a class="btn dark" href="https://t.me/doubletextswhenileave" target="_blank" rel="noopener">message me on telegram</a>
+        <a class="btn dark" href="https://discord.gg/BY734ZByYr" target="_blank" rel="noopener">join my discord</a>
+      </div>
+      <div class="me">
+        <div class="who glass" id="who" hidden>
+          <img id="avatar" alt="" width="56" height="56">
+          <p><b id="handle"></b><span id="doing"></span></p>
+          <button class="copy" id="copy" type="button" aria-label="copy my discord username">copy</button>
+        </div>
+        <p class="clock">it's <time id="clock"></time> for me in kuwait</p>
+      </div>
+      <div class="foot">
+        <p>developing for about three years in c++, python, java, rust, typescript, luau and sql</p>
+        <p><a class="link" href="https://github.com/balmainnn" target="_blank" rel="noopener">github</a> <a class="link" href="https://modrinth.com/user/balmain" target="_blank" rel="noopener">modrinth</a> <a class="link" href="#home">back to top</a></p>
+      </div>
+    </div>
+  </footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
